@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "nombre": "Casco Integral Deportivo Negro Mate",
+    "precio": 240.0,
+    "categoria": "Cascos y cabezales",
+    "imagen": "https://scorpionexo.com.mx/cdn/shop/files/3399990108979-3.webp?v=1768601982&width=3840",
+    "descripcion": "Casco integral aerodinámico en acabado negro mate con visor antirrayas y ventilación frontal."
+  },
+  {
+    "id": 2,
+    "nombre": "Casco Abatible Modular con Doble Visor",
+    "precio": 310.0,
+    "categoria": "Cascos y cabezales",
+    "imagen": "https://media.s-bol.com/g0XoKDlZ53LY/lOo1Mn5/550x581.jpg",
+    "descripcion": "Casco modular abatible con mentonera de apertura rápida, visor solar interno y acolchado lavable."
+  },
+  {
+    "id": 3,
+    "nombre": "Casco Cross Enduro Doble Propósito",
+    "precio": 275.0,
+    "categoria": "Cascos y cabezales",
+    "imagen": "https://data.outletmoto.eu/imgprodotto/moto-cross-enduro-helmet-ufo-intrepid-black-orange-matt_233462_zoom.jpg",
+    "descripcion": "Casco tipo enduro con visera ajustable y amplia entrada de aire para trocha, ruta o ciudad."
+  },
+  {
+    "id": 4,
+    "nombre": "Casco Jet Urbano Estilo Clásico",
+    "precio": 165.0,
+    "categoria": "Cascos y cabezales",
+    "imagen": "https://www.mkcmoto.com/media/catalog/product/cache/4ad0c3d4026da5a4bb75250275017d74/0/2/029250_500_1_LS2_OF620_Classy_Helmet.jpg",
+    "descripcion": "Casco abierto ligero de estilo urbano, ideal para desplazamientos diarios en ciudad."
+  },
+  {
+    "id": 5,
+    "nombre": "Mica Visor Ahumado para Casco Integral",
+    "precio": 58.0,
+    "categoria": "Cascos y cabezales",
+    "imagen": "https://scorpionexo.com.mx/cdn/shop/files/3399990108979-3.webp?v=1768601982&width=3840",
+    "descripcion": "Visor de repuesto tonalidad ahumada para días soleados con sistema de anclaje rápido."
+  },
+  {
+    "id": 6,
+    "nombre": "Guantes Reforzados para Ruta",
+    "precio": 85.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://www.sportsbikeshop.co.uk/product_images/weise_gloves_leather_streetfight.jpg",
+    "descripcion": "Guantes con protección rígida en nudillos, palma antideslizante y cierre regulable en muñeca."
+  },
+  {
+    "id": 7,
+    "nombre": "Guantes Impermeables Térmicos de Invierno",
+    "precio": 98.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://down-br.img.susercontent.com/file/br-11134201-22120-nl4amg4z0alv93",
+    "descripcion": "Guantes con forro térmico y membrana impermeable para mantener las manos secas y abrigadas."
+  },
+  {
+    "id": 8,
+    "nombre": "Guantes Cortos Ventilados de Verano",
+    "precio": 62.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://www.sportsbikeshop.co.uk/product_images/weise_gloves_leather_streetfight.jpg",
+    "descripcion": "Guantes ligeros con malla transpirable y refuerzo en palma para uso diario en climas cálidos."
+  },
+  {
+    "id": 9,
+    "nombre": "Chaqueta de Moto con Protecciones CE",
+    "precio": 340.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://nnmotogears.com/cdn/shop/files/RaidaFrigateMotorcycleJacketCELevel2ArmorsTitaniumShoulderSlidersThermal_RainLinerInclud_1.jpg?v=1755771825",
+    "descripcion": "Chaqueta resistente a la abrasión con protecciones removibles en hombros, codos y espalda."
+  },
+  {
+    "id": 10,
+    "nombre": "Impermeable Completo Chaqueta y Pantalón",
+    "precio": 95.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://down-br.img.susercontent.com/file/br-11134201-22120-nl4amg4z0alv93",
+    "descripcion": "Traje impermeable de dos piezas con costuras selladas y bandas reflectivas de alta visibilidad."
+  },
+  {
+    "id": 11,
+    "nombre": "Rodilleras Articuladas de Protección",
+    "precio": 79.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://nnmotogears.com/cdn/shop/files/RaidaFrigateMotorcycleJacketCELevel2ArmorsTitaniumShoulderSlidersThermal_RainLinerInclud_1.jpg?v=1755771825",
+    "descripcion": "Par de rodilleras ergonómicas con correas elásticas ajustables para ruta y conducción deportiva."
+  },
+  {
+    "id": 12,
+    "nombre": "Faja Lumbar de Soporte para Piloto",
+    "precio": 52.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://nnmotogears.com/cdn/shop/files/RaidaFrigateMotorcycleJacketCELevel2ArmorsTitaniumShoulderSlidersThermal_RainLinerInclud_1.jpg?v=1755771825",
+    "descripcion": "Faja elástica con refuerzo lumbar para brindar mayor soporte en trayectos largos o jornadas intensas."
+  },
+  {
+    "id": 13,
+    "nombre": "Pasamontañas Térmico Transpirable",
+    "precio": 28.0,
+    "categoria": "Indumentaria y protección",
+    "imagen": "https://down-br.img.susercontent.com/file/br-11134201-22120-nl4amg4z0alv93",
+    "descripcion": "Balaclava ligera y cómoda para usar bajo el casco, protegiendo rostro y cuello del viento."
+  },
+  {
+    "id": 14,
+    "nombre": "Exploradoras LED Auxiliares Doble Tono",
+    "precio": 130.0,
+    "categoria": "Iluminación",
+    "imagen": "https://motofever.com/cdn/shop/files/L16.png?v=1749635351&width=2048",
+    "descripcion": "Par de faros LED auxiliares con luz blanca y ámbar, ideales para carretera, lluvia o neblina."
+  },
+  {
+    "id": 15,
+    "nombre": "Foco LED H4 de Alta Potencia",
+    "precio": 75.0,
+    "categoria": "Iluminación",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_947558-MLB92301868857_092025-O-farol-bloco-aro-lmpada-4-pisca-cg-titan-125-fan125-titan150.webp",
+    "descripcion": "Lámpara LED de reemplazo directo tipo H4 con haz definido y disipación térmica eficiente."
+  },
+  {
+    "id": 16,
+    "nombre": "Direccionales LED Secuenciales (Par)",
+    "precio": 48.0,
+    "categoria": "Iluminación",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_947558-MLB92301868857_092025-O-farol-bloco-aro-lmpada-4-pisca-cg-titan-125-fan125-titan150.webp",
+    "descripcion": "Par de direccionales con efecto dinámico y carcasa resistente al agua para mayor visibilidad."
+  },
+  {
+    "id": 17,
+    "nombre": "Luz Trasera LED con Stop Integrado",
+    "precio": 64.0,
+    "categoria": "Iluminación",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_947558-MLB92301868857_092025-O-farol-bloco-aro-lmpada-4-pisca-cg-titan-125-fan125-titan150.webp",
+    "descripcion": "Faro trasero multifunción de bajo consumo con iluminación clara de posición y frenado."
+  },
+  {
+    "id": 18,
+    "nombre": "Barra LED Mini para Defensas o Timón",
+    "precio": 88.0,
+    "categoria": "Iluminación",
+    "imagen": "https://motofever.com/cdn/shop/files/L16.png?v=1749635351&width=2048",
+    "descripcion": "Barra de iluminación compacta de cuerpo metálico con soporte ajustable para ampliar campo visual."
+  },
+  {
+    "id": 19,
+    "nombre": "Espejos Retrovisores Estilo Deportivo",
+    "precio": 65.0,
+    "categoria": "Espejos y mandos",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Par de espejos con diseño angular deportivo, cuerpo resistente y ajuste firme."
+  },
+  {
+    "id": 20,
+    "nombre": "Espejos Retrovisores Plegables Enduro",
+    "precio": 54.0,
+    "categoria": "Espejos y mandos",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Espejos articulados que se abaten ante impactos o ramas sin romperse fácilmente."
+  },
+  {
+    "id": 21,
+    "nombre": "Puños Antideslizantes de Caucho",
+    "precio": 36.0,
+    "categoria": "Espejos y mandos",
+    "imagen": "https://www.sportsbikeshop.co.uk/product_images/weise_gloves_leather_streetfight.jpg",
+    "descripcion": "Par de puños ergonómicos con textura de agarre firme para reducir vibraciones en las manos."
+  },
+  {
+    "id": 22,
+    "nombre": "Manijas de Freno y Embrague Regulables",
+    "precio": 92.0,
+    "categoria": "Espejos y mandos",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Juego de levas mecanizadas con ajuste de distancia para adaptarse al alcance de cada mano."
+  },
+  {
+    "id": 23,
+    "nombre": "Cubremanos (Handguards) con Estructura de Aluminio",
+    "precio": 115.0,
+    "categoria": "Espejos y mandos",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Protectores de manillar con alma metálica para resguardar manos y levas frente a golpes o viento."
+  },
+  {
+    "id": 24,
+    "nombre": "Control de Crucero / Acelerador Asistido",
+    "precio": 25.0,
+    "categoria": "Espejos y mandos",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Dispositivo de apoyo para el acelerador que ayuda a descansar la muñeca en viajes largos."
+  },
+  {
+    "id": 25,
+    "nombre": "Candado de Disco con Alarma",
+    "precio": 75.0,
+    "categoria": "Seguridad antirrobo",
+    "imagen": "https://i.ebayimg.com/images/g/4TAAAOSwD8Bi83PZ/s-l1600.jpg",
+    "descripcion": "Traba para disco de freno con sensor de movimiento y sirena sonora disuasoria."
+  },
+  {
+    "id": 26,
+    "nombre": "Cadena de Seguridad Reforzada con Candado",
+    "precio": 110.0,
+    "categoria": "Seguridad antirrobo",
+    "imagen": "https://i.ebayimg.com/images/g/4TAAAOSwD8Bi83PZ/s-l1600.jpg",
+    "descripcion": "Cadena de eslabones reforzados con forro protector para evitar rayones en el chasis o aro."
+  },
+  {
+    "id": 27,
+    "nombre": "Alarma para Moto con Control Remoto",
+    "precio": 89.0,
+    "categoria": "Seguridad antirrobo",
+    "imagen": "https://i.ebayimg.com/images/g/4TAAAOSwD8Bi83PZ/s-l1600.jpg",
+    "descripcion": "Sistema de seguridad con sensores de movimiento, aviso sonoro y mandos a distancia."
+  },
+  {
+    "id": 28,
+    "nombre": "Cable Recordatorio de Candado de Disco",
+    "precio": 22.0,
+    "categoria": "Seguridad antirrobo",
+    "imagen": "https://i.ebayimg.com/images/g/4TAAAOSwD8Bi83PZ/s-l1600.jpg",
+    "descripcion": "Cable espiral de alta visibilidad que conecta el candado al manillar para evitar arrancar puesto."
+  },
+  {
+    "id": 29,
+    "nombre": "Anclaje de Piso o Pared para Cadena",
+    "precio": 68.0,
+    "categoria": "Seguridad antirrobo",
+    "imagen": "https://i.ebayimg.com/images/g/4TAAAOSwD8Bi83PZ/s-l1600.jpg",
+    "descripcion": "Argolla metálica de anclaje fijo para asegurar la moto en cochera o patio."
+  },
+  {
+    "id": 30,
+    "nombre": "Top Case / Maletero Rígido 45 Litros",
+    "precio": 265.0,
+    "categoria": "Equipaje y carga",
+    "imagen": "https://www.motoworld.com.ph/cdn/shop/products/B32NB.jpg?v=1623989944&width=1214",
+    "descripcion": "Maletero trasero con base de montaje, cierre de seguridad y espacio para casco o equipaje."
+  },
+  {
+    "id": 31,
+    "nombre": "Mochila Rígida Aerodinámica Importada",
+    "precio": 175.0,
+    "categoria": "Equipaje y carga",
+    "imagen": "https://www.givi.com.br/FILES/files/Mondo-Touring%20NEW/mondo-touring-borse.jpg",
+    "descripcion": "Mochila de carcasa semi-rígida con compartimentos organizadores y correas ajustables."
+  },
+  {
+    "id": 32,
+    "nombre": "Bolso de Tanque Magnético Impermeable",
+    "precio": 120.0,
+    "categoria": "Equipaje y carga",
+    "imagen": "https://www.givi.com.br/FILES/files/Mondo-Touring%20NEW/mondo-touring-borse.jpg",
+    "descripcion": "Bolso compacto para tanque con ventana superior táctil y cubierta contra lluvia."
+  },
+  {
+    "id": 33,
+    "nombre": "Alforjas Laterales Blandas para Ruta",
+    "precio": 155.0,
+    "categoria": "Equipaje y carga",
+    "imagen": "https://www.givi.com.br/FILES/files/Mondo-Touring%20NEW/mondo-touring-borse.jpg",
+    "descripcion": "Par de alforjas laterales de gran capacidad para viajes y transporte de carga."
+  },
+  {
+    "id": 34,
+    "nombre": "Malla Elástica Portaequipaje con Ganchos",
+    "precio": 24.0,
+    "categoria": "Equipaje y carga",
+    "imagen": "https://www.givi.com.br/FILES/files/Mondo-Touring%20NEW/mondo-touring-borse.jpg",
+    "descripcion": "Red elástica resistente con ganchos recubiertos para sujetar bultos o cascos en el asiento."
+  },
+  {
+    "id": 35,
+    "nombre": "Soporte de Celular con Antivibración",
+    "precio": 55.0,
+    "categoria": "Electrónica y accesorios",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Soporte con módulo antivibración y sujeción firme para usar GPS durante el trayecto."
+  },
+  {
+    "id": 36,
+    "nombre": "Cargador USB Dual con Voltímetro",
+    "precio": 42.0,
+    "categoria": "Electrónica y accesorios",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Tomacorriente USB para moto con indicador digital de voltaje de batería y tapa protectora."
+  },
+  {
+    "id": 37,
+    "nombre": "Intercomunicador Bluetooth para Casco",
+    "precio": 210.0,
+    "categoria": "Electrónica y accesorios",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Sistema de comunicación inalámbrico para llamadas, música e indicaciones de ruta en casco."
+  },
+  {
+    "id": 38,
+    "nombre": "Soporte para Cámara de Acción en Casco",
+    "precio": 34.0,
+    "categoria": "Electrónica y accesorios",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Kit de montura adhesiva y brazos articulados para grabar rutas en primera persona."
+  },
+  {
+    "id": 39,
+    "nombre": "Reloj Digital Impermeable para Timón",
+    "precio": 32.0,
+    "categoria": "Electrónica y accesorios",
+    "imagen": "https://www.kewig.com/upload/admin/20241123/2507d1216a037b68e39e6ffabb5518bb.png",
+    "descripcion": "Mini reloj de manillar resistente a salpicaduras con esfera visible de un vistazo."
+  },
+  {
+    "id": 40,
+    "nombre": "Sliders Anticaída de Chasis o Eje",
+    "precio": 84.0,
+    "categoria": "Chasis y protección de moto",
+    "imagen": "https://images.tcdn.com.br/img/img_prod/983748/kit_relacao_para_moto_biz_125_ate_2011_coxim_pastilha_traseira_filtro_de_ar_disco_embreagem_3261_1_2af0f57d781b4c0174147b7f659946fd.jpg",
+    "descripcion": "Topes protectores diseñados para absorber el primer impacto en caídas leves o estacionamiento."
+  },
+  {
+    "id": 41,
+    "nombre": "Protector de Tanque (Tank Pad) Antirrayas",
+    "precio": 29.0,
+    "categoria": "Chasis y protección de moto",
+    "imagen": "https://images.tcdn.com.br/img/img_prod/983748/kit_relacao_para_moto_biz_125_ate_2011_coxim_pastilha_traseira_filtro_de_ar_disco_embreagem_3261_1_2af0f57d781b4c0174147b7f659946fd.jpg",
+    "descripcion": "Adhesivo protector para el tanque de combustible que evita rayones por cierres o hebillas."
+  },
+  {
+    "id": 42,
+    "nombre": "Grips Antideslizantes Laterales para Tanque",
+    "precio": 45.0,
+    "categoria": "Chasis y protección de moto",
+    "imagen": "https://images.tcdn.com.br/img/img_prod/983748/kit_relacao_para_moto_biz_125_ate_2011_coxim_pastilha_traseira_filtro_de_ar_disco_embreagem_3261_1_2af0f57d781b4c0174147b7f659946fd.jpg",
+    "descripcion": "Almohadillas laterales de goma con agarre para mejorar la sujeción de las rodillas al frenar o girar."
+  },
+  {
+    "id": 43,
+    "nombre": "Funda Impermeable para Moto Exterior",
+    "precio": 78.0,
+    "categoria": "Chasis y protección de moto",
+    "imagen": "https://down-br.img.susercontent.com/file/br-11134201-22120-nl4amg4z0alv93",
+    "descripcion": "Cobertor protector contra lluvia, polvo y sol con ajuste inferior para mantener la moto resguardada."
+  },
+  {
+    "id": 44,
+    "nombre": "Extensor de Pata de Cabra (Base Ancha)",
+    "precio": 35.0,
+    "categoria": "Chasis y protección de moto",
+    "imagen": "https://images.tcdn.com.br/img/img_prod/983748/kit_relacao_para_moto_biz_125_ate_2011_coxim_pastilha_traseira_filtro_de_ar_disco_embreagem_3261_1_2af0f57d781b4c0174147b7f659946fd.jpg",
+    "descripcion": "Placa de apoyo ampliada para evitar que la pata lateral se hunda en tierra, grava o asfalto blando."
+  },
+  {
+    "id": 45,
+    "nombre": "Kit de Arrastre (Catalina, Piñón y Cadena)",
+    "precio": 165.0,
+    "categoria": "Mecánica y transmisión",
+    "imagen": "https://images.tcdn.com.br/img/img_prod/983748/kit_relacao_para_moto_biz_125_ate_2011_coxim_pastilha_traseira_filtro_de_ar_disco_embreagem_3261_1_2af0f57d781b4c0174147b7f659946fd.jpg",
+    "descripcion": "Conjunto de transmisión para una entrega de potencia suave y desgaste parejo."
+  },
+  {
+    "id": 46,
+    "nombre": "Pastillas de Freno Delanteras y Traseras",
+    "precio": 49.0,
+    "categoria": "Mecánica y transmisión",
+    "imagen": "https://images.tcdn.com.br/img/img_prod/983748/kit_relacao_para_moto_biz_125_ate_2011_coxim_pastilha_traseira_filtro_de_ar_disco_embreagem_3261_1_2af0f57d781b4c0174147b7f659946fd.jpg",
+    "descripcion": "Juego de pastillas de freno con buena fricción y respuesta estable en ciudad o carretera."
+  },
+  {
+    "id": 47,
+    "nombre": "Filtro de Aire lavable de Alto Flujo",
+    "precio": 72.0,
+    "categoria": "Mecánica y transmisión",
+    "imagen": "https://www.bizimmotor.com/include/3rdparty/PHPThumb/phpThumb.php?ar=x&bg=FFFFFF&far=1&hash=3a509cb7c15d661a5d1638268c1bcb22d2f50dc2c1ec2dc18eba4805a75d7fd0&src=..%2F..%2F..%2Fimages%2Furunler%2FMondial-150-200-X-Treme-Max-Bakim-Seti--9-Parca--resim-136411.jpg&w=0&zc=",
+    "descripcion": "Filtro reutilizable diseñado para favorecer el paso de aire y mantener el motor limpio."
+  },
+  {
+    "id": 48,
+    "nombre": "Lubricante en Spray para Cadena de Moto",
+    "precio": 38.0,
+    "categoria": "Cuidado y limpieza",
+    "imagen": "https://www.bizimmotor.com/include/3rdparty/PHPThumb/phpThumb.php?ar=x&bg=FFFFFF&far=1&hash=3a509cb7c15d661a5d1638268c1bcb22d2f50dc2c1ec2dc18eba4805a75d7fd0&src=..%2F..%2F..%2Fimages%2Furunler%2FMondial-150-200-X-Treme-Max-Bakim-Seti--9-Parca--resim-136411.jpg&w=0&zc=",
+    "descripcion": "Lubricante adherente que reduce la fricción de la cadena y resiste salpicaduras."
+  },
+  {
+    "id": 49,
+    "nombre": "Cepillo Limpiador de Cadena 3 Lados",
+    "precio": 26.0,
+    "categoria": "Cuidado y limpieza",
+    "imagen": "https://www.bizimmotor.com/include/3rdparty/PHPThumb/phpThumb.php?ar=x&bg=FFFFFF&far=1&hash=3a509cb7c15d661a5d1638268c1bcb22d2f50dc2c1ec2dc18eba4805a75d7fd0&src=..%2F..%2F..%2Fimages%2Furunler%2FMondial-150-200-X-Treme-Max-Bakim-Seti--9-Parca--resim-136411.jpg&w=0&zc=",
+    "descripcion": "Cepillo con cerdas en tres caras para remover grasa y suciedad acumulada en eslabones."
+  },
+  {
+    "id": 50,
+    "nombre": "Kit de Limpieza y Detallado para Moto",
+    "precio": 69.0,
+    "categoria": "Cuidado y limpieza",
+    "imagen": "https://www.bizimmotor.com/include/3rdparty/PHPThumb/phpThumb.php?ar=x&bg=FFFFFF&far=1&hash=3a509cb7c15d661a5d1638268c1bcb22d2f50dc2c1ec2dc18eba4805a75d7fd0&src=..%2F..%2F..%2Fimages%2Furunler%2FMondial-150-200-X-Treme-Max-Bakim-Seti--9-Parca--resim-136411.jpg&w=0&zc=",
+    "descripcion": "Set práctico con paños de microfibra y productos de limpieza para carenado, rines y acabados."
+  }
+]

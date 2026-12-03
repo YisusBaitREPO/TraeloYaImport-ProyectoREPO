@@ -1,0 +1,170 @@
+/* --- MODO OSCURO TRÁELO YA --- */
+body.tema-oscuro {
+  --negro: #ffffff;
+  --negro-texto: #e5e5e5;
+  --negro-suave: #161616;
+  --rojo: #d91b24;
+  --rojo-hover: #b3121a;
+  --blanco: #161616;
+  --gris-claro: #0f0f0f;
+  --gris-fondo: #0a0a0a;
+  --gris-borde: #2a2a2a;
+  --gris-texto: #b0b0b0;
+  --sombra-tarjeta: 0 4px 14px rgba(0, 0, 0, 0.5);
+  --sombra-hover: 0 8px 20px rgba(0, 0, 0, 0.7);
+
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+/* Header y Footer en negro profundo */
+body.tema-oscuro .header,
+body.tema-oscuro .footer {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  border-color: #d91b24;
+}
+
+body.tema-oscuro .nav-link {
+  color: #ffffff;
+}
+
+body.tema-oscuro .nav-link:hover {
+  color: #d91b24;
+}
+
+body.tema-oscuro .logo-img {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: lighten;
+}
+
+body.tema-oscuro .footer-bottom {
+  background-color: #161616;
+  color: #b0b0b0;
+}
+
+/* Selector de tema en el Header */
+.selector-tema {
+  background-color: transparent;
+  color: inherit;
+  border: 1px solid #d91b24;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+body.tema-oscuro .selector-tema {
+  background-color: #161616;
+  color: #ffffff;
+}
+
+body.tema-oscuro .selector-tema option {
+  background-color: #161616;
+  color: #ffffff;
+}
+
+/* Secciones y encabezados */
+body.tema-oscuro .nosotros-hero,
+body.tema-oscuro .contacto-hero,
+body.tema-oscuro .catalogo-hero {
+  background-color: #0f0f0f;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+body.tema-oscuro .seccion-oscura {
+  background-color: #050505;
+  color: #ffffff;
+}
+
+/* Tarjetas, filtros y formularios */
+body.tema-oscuro .tarjeta,
+body.tema-oscuro .tarjeta-oscura,
+body.tema-oscuro .tarjeta-producto,
+body.tema-oscuro .catalogo-filtros,
+body.tema-oscuro .contacto-formulario-caja,
+body.tema-oscuro .detalle-grid,
+body.tema-oscuro .espacio-imagen {
+  background-color: #161616;
+  border-color: #2a2a2a;
+  color: #ffffff;
+}
+
+body.tema-oscuro .tarjeta p,
+body.tema-oscuro .producto-desc,
+body.tema-oscuro .detalle-desc {
+  color: #b0b0b0;
+}
+
+body.tema-oscuro .producto-precio,
+body.tema-oscuro .detalle-info h1,
+body.tema-oscuro .producto-cuerpo h3,
+body.tema-oscuro .btn-volver {
+  color: #ffffff;
+}
+
+body.tema-oscuro .detalle-precio {
+  color: #d91b24;
+}
+
+/* Inputs y botones de filtro */
+body.tema-oscuro .campo-grupo input,
+body.tema-oscuro .campo-grupo textarea,
+body.tema-oscuro .filtro-bloque input,
+body.tema-oscuro .btn-categoria {
+  background-color: #0a0a0a;
+  border-color: #2a2a2a;
+  color: #ffffff;
+}
+
+body.tema-oscuro .btn-categoria:hover {
+  border-color: #d91b24;
+  color: #d91b24;
+}
+
+body.tema-oscuro .btn-categoria.activo {
+  background-color: #d91b24;
+  border-color: #d91b24;
+  color: #ffffff;
+}
+
+body.tema-oscuro .producto-img-caja,
+body.tema-oscuro .detalle-img-caja {
+  background-color: #0a0a0a;
+  border-color: #2a2a2a;
+}
+
+/* --- ARREGLO DE PORTADA EN MODO OSCURO --- */
+body.tema-oscuro .hero {
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+/* Cubre cualquier div o capa blanca que haga el degradado sobre la imagen */
+body.tema-oscuro .hero > div:not(.contenedor):not(.hero-contenido),
+body.tema-oscuro .hero-overlay,
+body.tema-oscuro .hero-degradado {
+  background: linear-gradient(
+    to right,
+    #0a0a0a 0%,
+    #0a0a0a 48%,
+    rgba(10, 10, 10, 0.78) 72%,
+    rgba(10, 10, 10, 0.25) 100%
+  ) !important;
+}
+
+body.tema-oscuro .hero .contenedor,
+body.tema-oscuro .hero-contenido {
+  position: relative;
+  z-index: 2;
+}
+
+body.tema-oscuro .hero h1 {
+  color: #ffffff;
+}
+
+body.tema-oscuro .hero p {
+  color: #d4d4d4;
+}
